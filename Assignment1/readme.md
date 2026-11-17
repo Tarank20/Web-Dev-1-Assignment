@@ -1,40 +1,104 @@
- Personal Portfolio Website
+ Project Description
 
- About the Project
+This is a personal portfolio website created using HTML and CSS. It showcases my personal introduction, skills, projects, and contact information.
 
-This is a simple one-page personal portfolio website created using HTML.
-The website showcases my introduction, projects, technical skills, and contact information.
+The website is designed with a modern and professional layout using CSS Flexbox, Grid, animations, hover effects, and responsive design.
 
- Technologies Used
+Technologies Used
 
- HTML5
+HTML5
 
- Sections Included
+CSS3
 
- Home – Introduction and welcome section
- About – Short introduction and profile information
- Projects – Details of my projects
- Skills – Technical skills and tools
- Contact – Contact information
+Flexbox
 
- Features
+CSS Grid
 
- Semantic HTML structure
- Simple and clean layout
-Profile image with appropriate alt text
- Projects section
- Skills table
- Contact section
- Easy-to-understand HTML code
+CSS Animations
 
- How to Run
+Media Queries
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open index.html in any web browser.
+Website Sections
 
- Author
+Header: Contains the portfolio title and navigation menu.
 
-Taranpreet Kaur
+About: Introduces me and displays my profile picture.
 
-This project was created as part of my web development/HTML assignment.
+Skills: Displays my technical skills and learning levels.
+
+Projects: Showcases sample projects with short descriptions.
+
+Contact: Includes a contact form with name, email, and message fields.
+
+Footer: Displays portfolio copyright information.
+
+Features
+
+Modern and attractive user interface.
+
+Responsive design for desktop, tablet, and mobile devices.
+
+CSS Flexbox and Grid layouts.
+
+Animated text and smooth transitions.
+
+Hover effects on navigation links, buttons, and project cards.
+
+Consistent color theme and readable typography.
+
+Clean and well-structured HTML and CSS code.
+
+Responsive Design
+
+Media queries are used to adjust the website layout for different screen sizes.
+
+Desktop: Full layout with properly aligned sections.
+
+Tablet: Adjusted spacing and flexible navigation.
+
+Mobile: Content adjusts to smaller screens and project cards stack vertically.
+
+Project Folder Structure
+
+My-Portfolio/
+│
+├── index.html
+├── style.css
+├── README.md
+│
+└── image/
+    └── profile.jpeg
+
+How to Run the Project
+
+Download or clone the project repository.
+
+Open the project folder in Visual Studio Code.
+
+Open the index.html file.
+
+Run the website using Live Server or open it in a web browser.
+
+Learning Outcomes
+
+Through this project, I learned:
+
+How to structure a website using HTML5.
+
+How to style webpages using CSS3.
+
+How to use Flexbox and Grid for layouts.
+
+How to create animations and hover effects.
+
+How to make websites responsive using media queries.
+
+How to organize project files properly.
+
+Author
+
+Name: Taranpreet Kaur
+
+Project: Personal Portfolio Website
+
+Year: 2026

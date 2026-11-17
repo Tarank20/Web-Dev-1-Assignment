@@ -1,79 +1,346 @@
-/* General Styling */
-body {
-    font-family: Arial, sans-serif;
+
+/* 
+   1. GENERAL STYLING
+ */
+
+* {
     margin: 0;
-    background-color: #f4f4f4;
-    color: #333333;
-    text-align: center;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
-/* Header */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: lightpink;
+    line-height: 1.6;
+}
+
+/* 
+   2. HEADER / NAVIGATION
+*/
+
 header {
-    background-color:purple;
+    background-color: lightpink;
     color: white;
-    padding: 15px;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
 }
 
 header h1 {
-    margin: 0;
+    font-size: 28px;
+    letter-spacing: 1px;
 }
 
-/* Navigation */
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
 nav a {
     color: white;
     text-decoration: none;
-    padding: 10px;
-    display: inline-block;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
 }
 
 nav a:hover {
-    background-color: purple;
+    color: lightpink;
 }
 
-/* Sections */
-section {
-    padding: 25px;
-    border-bottom: 1px solid #cccccc;
+/* 
+   3. ABOUT / HERO SECTION
+*/
+
+#about {
+    min-height: 420px;
+    padding: 70px 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    animation: fadeIn 1.2s ease;
 }
 
-/* Profile Photo */
-.profile-img {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
+#about h2 {
+    font-size: 36px;
+    color: lightpink;
+    margin-bottom: 20px;
+}
+
+.profile-image {
+    width: 200px;
+    height: 200px;
     object-fit: cover;
-    display: block;
-    margin: 15px auto;
-    border: 3px solid purple;
+    border-radius: 50%;
+    border: 5px lightpink;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px pink;
+    transition: transform 0.4s ease;
 }
 
-/* Skills Table */
-table {
-    margin: 20px auto;
+.profile-image:hover {
+    transform: scale(1.08);
+}
+
+#about p {
+    max-width: 650px;
+    font-size: 18px;
+    color: pink;
+}
+
+/* 
+   4. SKILLS SECTION
+ */
+
+#skills {
+    padding: 65px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+#skills h2,
+#projects h2,
+#contact h2 {
+    font-size: 32px;
+    color: lightpink;
+    margin-bottom: 30px;
+}
+
+#skills table {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
     border-collapse: collapse;
-    width: 60%;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
 }
 
-th, td {
-    border: 1px solid purple;
-    padding: 10px;
-}
-
-th {
-    background-color: purple;
+#skills th {
+    background-color: lightpink;
     color: white;
+    padding: 16px;
 }
 
-/* Buttons */
+#skills td {
+    padding: 14px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+#skills tr:hover {
+    background-color: #eff6ff;
+}
+
+/* 
+   5. PROJECTS SECTION
+ */
+
+#projects {
+    padding: 65px 10%;
+    text-align: center;
+    background-color: #eff6ff;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+#projects h2 {
+    grid-column: 1 / -1;
+}
+
+.project-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px pink;
+}
+
+.project-card h3 {
+    color: light pink;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: lightpink;
+}
+
+/* 
+   6. CONTACT SECTION
+*/
+
+#contact {
+    padding: 65px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+#contact form {
+    max-width: 550px;
+    margin: auto;
+}
+
+.contact-table {
+    width: 100%;
+    border-spacing: 12px;
+}
+
+.contact-table td:first-child {
+    text-align: left;
+    font-weight: 600;
+    color: lightpink;
+}
+
+.contact-table input,
+.contact-table textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-table input:focus,
+.contact-table textarea:focus {
+    border-color: lightpink;
+    box-shadow: 0 0 5px pink;
+}
+
+.contact-table textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
 button {
-    background-color: purple;
+    background-color: lightpink;
     color: white;
-    padding: 10px 25px;
     border: none;
-    border-radius: 5px;
+    padding: 12px 35px;
+    border-radius: 7px;
+    font-size: 16px;
     cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 button:hover {
-    background-color: purple;
+    background-color: lightpink;
+    transform: scale(1.05);
+}
+
+/*   7. FOOTER
+ */
+
+footer {
+    background-color: light pink;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 15px;
+}
+
+/* 
+   8. ANIMATION
+ */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 
+   9. TABLET RESPONSIVENESS
+*/
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #projects {
+        grid-template-columns: 1fr;
+    }
+
+    #about {
+        padding: 50px 6%;
+    }
+}
+
+/* 
+   10. MOBILE RESPONSIVENESS
+ */
+
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    #about h2 {
+        font-size: 28px;
+    }
+
+    #about p {
+        font-size: 16px;
+    }
+
+    #skills,
+    #projects,
+    #contact {
+        padding: 45px 5%;
+    }
+
+    #skills h2,
+    #projects h2,
+    #contact h2 {
+        font-size: 26px;
+    }
+
+    .contact-table {
+        border-spacing: 5px;
+    }
+
+    .contact-table td {
+        display: block;
+        width: 100%;
+        padding: 5px;
+    }
 }
