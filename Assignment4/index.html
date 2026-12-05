@@ -1,60 +1,254 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Food Delivery</title>
 
-    <title>My Quiz Project</title>
-    
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Header -->
     <header>
-        <h1>Prompt Quizzer</h1>
-        <p>Test Your Knowledge!</p>
+        <nav class="navbar">
+            <a href="#home" class="logo">Foodie<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#restaurants">Restaurants</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#restaurants" class="nav-btn">Order Now</a>
+        </nav>
     </header>
 
-    <main class="container">
+    <main id="main">
 
-        <section class="quiz-box">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">FAST DELIVERY • FRESH FOOD</p>
 
-            <h2>Welcome to the Quiz Game</h2>
+                <h1>Delicious Food,<br>
+                    Delivered <span>To You.</span>
+                </h1>
 
-            <p>
-                Answer the questions and check your knowledge.
-            </p>
+                <p>
+                    Order your favourite meals from the best restaurants
+                    around you and enjoy fresh food at your doorstep.
+                </p>
 
-            <div class="info">
-                <div class="info-card">
-                    <h3>5</h3>
-                    <p>Questions</p>
-                </div>
-
-                <div class="info-card">
-                    <h3>100%</h3>
-                    <p>Fun</p>
-                </div>
+                <a href="#restaurants" class="primary-btn">Explore Food</a>
             </div>
 
-            <button onclick="runQuiz()">
-                Start Quiz
-            </button>
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700"
+                    alt="Freshly prepared pizza with toppings">
+            </div>
+        </section>
 
-            <p class="note">
-                Your questions will appear in popup boxes.
-            </p>
+        <!-- Search Section -->
+        <section class="search-section">
+            <form class="search-box" action="#">
+                <label for="food-search">Find your favourite food</label>
+                <input type="search" id="food-search"
+                    placeholder="Search food or restaurant">
+                <button type="submit">Search</button>
+            </form>
+        </section>
 
+        <!-- Categories -->
+        <section class="section" id="categories">
+            <div class="section-heading">
+                <p>EXPLORE MENU</p>
+                <h2>Popular Categories</h2>
+            </div>
+
+            <div class="category-grid">
+                <article class="category-card">
+                    <div class="category-icon">🍕</div>
+                    <h3>Pizza</h3>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">🍔</div>
+                    <h3>Burgers</h3>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">🍣</div>
+                    <h3>Sushi</h3>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">🍛</div>
+                    <h3>Indian</h3>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">🍜</div>
+                    <h3>Chinese</h3>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">🍰</div>
+                    <h3>Desserts</h3>
+                </article>
+            </div>
+        </section>
+
+        <!-- Restaurants -->
+        <section class="section restaurants" id="restaurants">
+            <div class="section-heading">
+                <p>OUR TOP PICKS</p>
+                <h2>Featured Restaurants</h2>
+            </div>
+
+            <div class="restaurant-grid">
+
+                <article class="restaurant-card">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+                        alt="Fresh cheese pizza">
+
+                    <div class="card-content">
+                        <h3>Pizza Palace</h3>
+                        <p>Italian • Pizza • Fast Food</p>
+                        <div class="card-bottom">
+                            <span>⭐ 4.8</span>
+                            <span>₹199 onwards</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+                        alt="Juicy burger with fresh vegetables">
+
+                    <div class="card-content">
+                        <h3>Burger Hub</h3>
+                        <p>American • Burgers • Snacks</p>
+                        <div class="card-bottom">
+                            <span>⭐ 4.6</span>
+                            <span>₹149 onwards</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600"
+                        alt="Japanese sushi platter">
+
+                    <div class="card-content">
+                        <h3>Sushi World</h3>
+                        <p>Japanese • Sushi • Asian</p>
+                        <div class="card-bottom">
+                            <span>⭐ 4.7</span>
+                            <span>₹299 onwards</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600"
+                        alt="Indian curry served with rice">
+
+                    <div class="card-content">
+                        <h3>Spice Route</h3>
+                        <p>Indian • Curry • Traditional</p>
+                        <div class="card-bottom">
+                            <span>⭐ 4.9</span>
+                            <span>₹179 onwards</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Offers -->
+        <section class="offer-section" id="offers">
+            <div>
+                <p>LIMITED TIME OFFER</p>
+                <h2>Get 30% OFF on Your First Order!</h2>
+                <p>Enjoy delicious meals with exciting discounts.</p>
+                <a href="#restaurants" class="offer-btn">Order Today</a>
+            </div>
+            <div class="offer-emoji">🍟</div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section testimonials">
+            <div class="section-heading">
+                <p>HAPPY CUSTOMERS</p>
+                <h2>What People Say</h2>
+            </div>
+
+            <div class="testimonial-grid">
+                <article class="testimonial-card">
+                    <p>"Amazing food and super fast delivery. Loved it!"</p>
+                    <h3>— Aanya</h3>
+                </article>
+
+                <article class="testimonial-card">
+                    <p>"The website is easy to use and has great options."</p>
+                    <h3>— Rohan</h3>
+                </article>
+
+                <article class="testimonial-card">
+                    <p>"Fresh food, great taste and wonderful service."</p>
+                    <h3>— Simran</h3>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section contact" id="contact">
+            <div class="section-heading">
+                <p>GET IN TOUCH</p>
+                <h2>Contact Us</h2>
+            </div>
+
+            <form class="contact-form" action="#">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="4"
+                    placeholder="Write your message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
         </section>
 
     </main>
 
+    <!-- Footer -->
     <footer>
-        <p>2026 My Quiz Project | Created by Taranpreet Kaur</p>
-    </footer>
+        <h2>Foodie<span>.</span></h2>
+        <p>Good food. Good mood. Delivered fresh.</p>
 
-    <script src="quiz.js"></script>
+        <div class="social-links">
+            <a href="https://www.instagram.com/" aria-label="Instagram">Instagram</a>
+            <a href="https://www.facebook.com/" aria-label="Facebook">Facebook</a>
+        </div>
+
+        <p class="copyright">© 2026 Foodie. All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
